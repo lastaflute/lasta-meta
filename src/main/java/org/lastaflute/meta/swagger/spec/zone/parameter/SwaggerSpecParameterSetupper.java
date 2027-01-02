@@ -256,7 +256,7 @@ public class SwaggerSpecParameterSetupper {
             // simple order by class name
             // source code order depends on source parser so not uses here
             // (basically conflict validation should be fixed by application) 
-            return anno.getClass().getName();
+            return anno.annotationType().getName();
         }));
         return orderedList;
     }
